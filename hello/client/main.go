@@ -26,7 +26,7 @@ import (
 )
 
 func main() {
-	client, err := hello.NewClient("hello", client.WithHostPorts("0.0.0.0:8888"))
+	client, err := hello.NewClient("Hello", client.WithHostPorts("0.0.0.0:8888"))
 	if err != nil {
 		log.Fatal(err)
 	}
